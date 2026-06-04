@@ -1,0 +1,16 @@
+SALES REPORT
+========================================
+
+Total revenue: $1749.32
+Best day: 2026-01-17 ($579.80)
+
+BY PRODUCT
+  Widget A:
+    Revenue: $779.61
+    Quantity sold: 39
+  Widget B:
+    Revenue: $719.76
+    Quantity sold: 24
+  Widget C:
+    Revenue: $249.95
+    Quantity sold: 5
